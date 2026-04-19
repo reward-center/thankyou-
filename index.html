@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinder</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#f5f5f5;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+
+/* RUNNING TEXT */
+.marquee{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#2ecc71;
+  color:#fff;
+  padding:8px 0;
+  font-size:14px;
+  font-weight:bold;
+  overflow:hidden;
+  z-index:10;
+}
+
+.marquee span{
+  display:inline-block;
+  white-space:nowrap;
+  animation:run 10s linear infinite;
+}
+
+@keyframes run{
+  0%{transform:translateX(100%);}
+  100%{transform:translateX(-100%);}
+}
+
+/* CONTAINER */
+.box{
+  width:90%;
+  max-width:350px;
+  background:#fff;
+  border-radius:12px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  margin-top:40px;
+}
+
+/* IMAGE */
+img{
+  width:100%;
+  max-width:260px;
+  margin-bottom:15px;
+  border-radius:10px;
+}
+
+/* TEXT */
+.title{
+  font-size:20px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.desc{
+  font-size:14px;
+  color:#444;
+  line-height:1.5;
+  margin-bottom:20px;
+}
+
+/* BUTTON */
+.btn{
+  display:block;
+  width:100%;
+  padding:14px;
+  background:#2ecc71;
+  color:#fff;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+  font-size:16px;
+}
+
+.btn:hover{
+  background:#27ae60;
+}
+</style>
+</head>
+
+<body>
+
+<!-- RUNNING TEXT -->
+<div class="marquee">
+  <span>❤️ God fornøjelse ❤️</span>
+</div>
+
+<div class="box">
+
+<img src="https://www.image2url.com/r2/default/images/1776557309680-ab4d2a42-a73c-4cb2-8d50-8b716c8366b3.jpg">
+
+<div class="title">
+Tillykke! 🎉🥇
+</div>
+
+<div class="desc">
+Du vandt Treatz giveaway! <br><br>
+Du er den heldige vinder, som får 50 cookie doughs! 🍪 <br><br>
+Fuldfør 2 undersøgelser for at fortsætte.
+</div>
+
+<a href="https://appchecker.space/cl/i/271x3k" class="btn">
+Fortsæt
+</a>
+
+</div>
+
+</body>
+</html>
